@@ -9,6 +9,7 @@ on:
       - server/**
       - .github/workflows/qa-cicd.yml
       - Dockerfile
+      - k8s
   pull_request:
     branches:
       - main
